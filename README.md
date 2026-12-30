@@ -41,3 +41,7 @@ Expected exit code **1**. The install command and both headings match. The listi
 For real checks, supply independent HTML fragments containing just the rendered skill content, excluding metadata and page navigation. Expand the full listing first. Give the command as a separate one-line text file. The tool recognizes `npx skills add OWNER/REPO --skill SLUG` and the equivalent full HTTPS GitHub repository URL. Check other formats manually. Each file must be a regular UTF-8 file of at most 2,000,000 bytes.
 
 This offline comparison covers headings and visible text grouped by section. It normalizes Unicode and whitespace. It cannot verify capture completeness, URL destinations, images, CSS visibility, code indentation, availability or the origin of the files. Inspect these separately. The tool never executes the command, interprets scripts or contacts the catalog.
+
+## License
+
+[MIT](LICENSE)
