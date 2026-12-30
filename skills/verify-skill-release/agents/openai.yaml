@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify a skill release"
+  short_description: "Compare a skill release with its installed files"
+  default_prompt: "Use $verify-skill-release to compare the tested package with a fresh installation and its catalog page."
